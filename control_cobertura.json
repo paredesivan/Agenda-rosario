@@ -2,25 +2,25 @@
   "fuentes_sin_diagnostico": [],
   "municipal": {
     "diagnostico_actual": true,
-    "fichas_consultadas": 40,
-    "aplazadas_por_bloqueo": 2,
-    "fichas_leidas": 40,
-    "no_consultadas_por_pausa": 0,
-    "consultas_fallidas": 0
+    "fichas_consultadas": 11,
+    "aplazadas_por_bloqueo": 1,
+    "fichas_leidas": 10,
+    "no_consultadas_por_pausa": 29,
+    "consultas_fallidas": 1
   },
   "pendientes": {
-    "cantidad": 247,
-    "mayores_7_dias": 213,
-    "antiguedad_maxima_dias": 41,
+    "cantidad": 248,
+    "mayores_7_dias": 219,
+    "antiguedad_maxima_dias": 42,
     "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
     "por_fuente": {
       "EntradaFan": 8,
       "Instituto Politécnico — Novedades": 10,
       "Planaxia": 11,
       "Rosario Times": 25,
-      "SalePlan": 193
+      "SalePlan": 194
     }
   },
-  "minutos_hasta_informe": 24.18,
+  "minutos_hasta_informe": 26.63,
   "tiempo_intervencion_humana": "No medido"
 }
