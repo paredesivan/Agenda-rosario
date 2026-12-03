@@ -3,15 +3,15 @@
   "municipal": {
     "diagnostico_actual": true,
     "fichas_consultadas": 40,
-    "aplazadas_por_bloqueo": 2,
+    "aplazadas_por_bloqueo": 1,
     "fichas_leidas": 40,
     "no_consultadas_por_pausa": 0,
     "consultas_fallidas": 0
   },
   "pendientes": {
     "cantidad": 252,
-    "mayores_7_dias": 222,
-    "antiguedad_maxima_dias": 44,
+    "mayores_7_dias": 225,
+    "antiguedad_maxima_dias": 45,
     "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
     "por_fuente": {
       "EntradaFan": 7,
@@ -21,6 +21,6 @@
       "SalePlan": 195
     }
   },
-  "minutos_hasta_informe": 34.3,
+  "minutos_hasta_informe": 38.63,
   "tiempo_intervencion_humana": "No medido"
 }
