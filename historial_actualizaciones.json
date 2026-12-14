@@ -1,5 +1,21 @@
 [
   {
+    "generado": "2026-12-13T21:12:05-03:00",
+    "ejecucion_id": "49180819734-1",
+    "modo": "actualizar",
+    "estado": "atencion",
+    "resumen": {
+      "eventos": 864,
+      "funciones_unicas": 864,
+      "nuevos": 84,
+      "ausentes": 4,
+      "duplicados": 1,
+      "conservados": 7,
+      "fuentes": 99
+    },
+    "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/49180819734"
+  },
+  {
     "generado": "2026-12-13T03:54:54-03:00",
     "ejecucion_id": "49076551360-1",
     "modo": "actualizar",
@@ -462,21 +478,5 @@
       "fuentes": 99
     },
     "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/46238004082"
-  },
-  {
-    "generado": "2026-11-28T21:01:46-03:00",
-    "ejecucion_id": "46202701044-1",
-    "modo": "actualizar",
-    "estado": "atencion",
-    "resumen": {
-      "eventos": 806,
-      "funciones_unicas": 806,
-      "nuevos": 0,
-      "ausentes": 0,
-      "duplicados": 4,
-      "conservados": 14,
-      "fuentes": 99
-    },
-    "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/46202701044"
   }
 ]
