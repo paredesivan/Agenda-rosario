@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generado": "2026-12-15T08:50:12-03:00",
-  "ejecucion_id": "49529216177-1",
-  "inicio": "2026-12-15T08:27:28-03:00",
+  "generado": "2026-12-16T03:21:10-03:00",
+  "ejecucion_id": "49730493068-1",
+  "inicio": "2026-12-16T02:57:19-03:00",
   "modo": "actualizar",
   "estado": "atencion",
-  "datos_actualizados": "2026-12-15 08:27",
-  "ultima_consulta_fuentes": "2026-12-15T08:49:52.813470-03:00",
+  "datos_actualizados": "2026-12-16 02:57",
+  "ultima_consulta_fuentes": "2026-12-16T03:20:49.831433-03:00",
   "fuentes_son_del_intento_actual": true,
   "resumen": {
-    "eventos": 917,
-    "funciones_unicas": 917,
-    "nuevos": 92,
+    "eventos": 937,
+    "funciones_unicas": 937,
+    "nuevos": 41,
     "ausentes": 0,
     "duplicados": 1,
     "conservados": 1,
@@ -32,21 +32,21 @@
     },
     {
       "tipo": "pendientes",
-      "mensaje": "280 candidatos llevan al menos siete días pendientes."
+      "mensaje": "281 candidatos llevan al menos siete días pendientes."
     }
   ],
   "fuentes": [
     {
       "nombre": "ATIR",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 2,
       "antes": 2,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -54,12 +54,12 @@
       "estado": "bien",
       "motivo": "Consulta completada.",
       "accion": "Sin intervención necesaria.",
-      "eventos": 55,
-      "antes": 55,
+      "eventos": 54,
+      "antes": 54,
       "conservados": 1,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -72,7 +72,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -85,7 +85,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -98,7 +98,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -112,7 +112,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Beatmemo",
@@ -125,7 +125,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Biblioteca Argentina Dr. Juan Álvarez",
@@ -137,7 +137,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -150,20 +150,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Caras y Caretas",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -176,7 +176,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -189,7 +189,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -202,7 +202,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -215,7 +215,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -228,7 +228,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -241,33 +241,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Club Fosse",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Cultural de Abajo",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -280,7 +280,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -293,7 +293,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -306,7 +306,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -319,7 +319,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -332,7 +332,7 @@
       "motivo": "Sin diagnóstico en esta ejecución.",
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -345,7 +345,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -358,7 +358,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -366,13 +366,13 @@
       "estado": "pendiente",
       "motivo": "Hay fichas pendientes de revisión.",
       "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
-      "eventos": 15,
-      "antes": 9,
+      "eventos": 17,
+      "antes": 15,
       "conservados": 0,
       "caida": false,
       "diagnostico_desde": "El Cairo — CSV",
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -385,7 +385,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -398,7 +398,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -411,7 +411,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -420,11 +420,11 @@
       "motivo": "Consulta completada.",
       "accion": "Sin intervención necesaria.",
       "eventos": 6,
-      "antes": 5,
+      "antes": 6,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -437,7 +437,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -450,20 +450,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Espacio Bravo",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -476,7 +476,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -490,7 +490,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Feria Internacional del Libro de Rosario",
@@ -502,7 +502,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -515,7 +515,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -528,7 +528,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -541,7 +541,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -554,7 +554,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -567,7 +567,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -580,7 +580,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -593,46 +593,46 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Escalera",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Grieta",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Morada",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -645,33 +645,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Sonrisa de Beckett",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Tornería",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -684,20 +684,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Metropolitano",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -710,7 +710,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -724,19 +724,19 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Municipalidad de Rosario",
       "estado": "atencion",
       "motivo": "La fuente limitó el acceso.",
       "accion": "Se respetan sus pausas. Revisar si se repite.",
-      "eventos": 748,
-      "antes": 663,
+      "eventos": 767,
+      "antes": 728,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -749,7 +749,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -763,7 +763,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo Histórico Provincial Julio Marc",
@@ -776,7 +776,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo Provincial de Ciencias Naturales Dr. Ángel Gallardo",
@@ -789,7 +789,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo Urbano Arte a la Vista",
@@ -801,7 +801,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -815,7 +815,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de Arte Decorativo Firma y Odilo Estévez",
@@ -828,7 +828,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de Arte Sacro Barnes",
@@ -841,7 +841,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de Bellas Artes Juan B. Castagnino",
@@ -854,7 +854,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de Sitio: \"El Paraná y las islas\"",
@@ -867,7 +867,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de la Bolsa de Comercio",
@@ -880,7 +880,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de la Ciudad",
@@ -893,7 +893,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de la Memoria",
@@ -906,7 +906,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de la Salud",
@@ -919,7 +919,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo de la ópera",
@@ -932,7 +932,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Museo del Deporte Santafesino",
@@ -945,7 +945,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "Passline",
@@ -957,7 +957,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -970,7 +970,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -983,7 +983,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -996,7 +996,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1009,7 +1009,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1022,7 +1022,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1035,7 +1035,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1048,7 +1048,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1061,7 +1061,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1074,7 +1074,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1087,7 +1087,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1100,20 +1100,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Rosario en Cartel",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 5,
       "antes": 5,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1126,7 +1126,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1140,7 +1140,7 @@
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": false,
       "ultimo_diagnostico": "2026-12-14T11:31:18-03:00",
-      "dias_sin_diagnostico": 1
+      "dias_sin_diagnostico": 2
     },
     {
       "nombre": "SalePlan",
@@ -1152,7 +1152,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1165,20 +1165,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Tandava",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1191,7 +1191,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1204,7 +1204,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1217,7 +1217,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1230,20 +1230,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Teatro de la Manzana",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1256,7 +1256,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1269,7 +1269,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1282,7 +1282,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1295,7 +1295,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1308,7 +1308,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1321,7 +1321,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-15T08:50:12-03:00",
+      "ultimo_diagnostico": "2026-12-16T03:21:10-03:00",
       "dias_sin_diagnostico": 0
     }
   ],
@@ -1365,7 +1365,7 @@
   ],
   "auditoria": {},
   "tareas_retiradas": {
-    "fecha": "2026-12-15T08:50:10-03:00",
+    "fecha": "2026-12-16T03:21:08-03:00",
     "desactivadas": [],
     "archivados": [],
     "pendientes": [
@@ -1378,287 +1378,287 @@
       "pruebas.yml"
     ]
   },
-  "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/49529216177",
+  "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/49730493068",
   "cambios": {
     "nuevos": [
       {
         "fecha": "2026-12-17",
         "hora": "18:00",
-        "nombre": "ISLANDIA",
-        "lugar": "El Cairo Cine Público",
-        "origen": "El Cairo Cine Público"
+        "nombre": "Noche de Costa Alta",
+        "lugar": "Avenida Eudoro Carrasco, de David Peña a Galicia",
+        "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-18",
-        "hora": "18:00",
-        "nombre": "SUSANA RINALDI, LIBRE",
-        "lugar": "El Cairo Cine Público",
-        "origen": "El Cairo Cine Público"
-      },
-      {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-17",
         "hora": "20:30",
-        "nombre": "PERFUME, UNA PELÍCULA DE MARÍA GABRIELA EPUMER",
+        "nombre": "XUL",
         "lugar": "El Cairo Cine Público",
         "origen": "El Cairo Cine Público"
       },
       {
         "fecha": "2026-12-19",
-        "hora": "18:00",
-        "nombre": "TIERRA DE MI PADRE",
-        "lugar": "El Cairo Cine Público",
-        "origen": "El Cairo Cine Público"
-      },
-      {
-        "fecha": "2026-12-20",
-        "hora": "20:30",
-        "nombre": "ISLANDIA",
-        "lugar": "El Cairo Cine Público",
-        "origen": "El Cairo Cine Público"
-      },
-      {
-        "fecha": "2026-12-20",
         "hora": "22:30",
-        "nombre": "PERFUME, UNA PELÍCULA DE MARÍA GABRIELA EPUMER",
+        "nombre": "XUL",
         "lugar": "El Cairo Cine Público",
         "origen": "El Cairo Cine Público"
       },
       {
-        "fecha": "2026-12-15",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
-        "origen": "Municipalidad de Rosario"
-      },
-      {
-        "fecha": "2026-12-15",
-        "hora": "08:30",
-        "nombre": "Ferias Navideñas",
+        "fecha": "2026-12-16",
+        "hora": "09:00",
+        "nombre": "Ferias Navideñas - 16 de diciembre",
         "lugar": "Plaza Gral. José de San Martín",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-15",
-        "hora": "09:00",
-        "nombre": "Ferias Navideñas",
-        "lugar": "San Martín y Ayolas",
+        "fecha": "2026-12-16",
+        "hora": "15:00",
+        "nombre": "Ferias Navideñas - 16 de diciembre",
+        "lugar": "Plaza Gral. José de San Martín",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-15",
-        "hora": "09:00",
-        "nombre": "Ferias Navideñas",
-        "lugar": "Plaza del Foro Dr. Vélez Sarsfield",
-        "origen": "Municipalidad de Rosario"
-      },
-      {
-        "fecha": "2026-12-15",
-        "hora": "09:30",
-        "nombre": "Ferias Navideñas",
-        "lugar": "Av. Francia 4435",
-        "origen": "Municipalidad de Rosario"
-      },
-      {
-        "fecha": "2026-12-15",
+        "fecha": "2026-12-19",
         "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-15",
+        "fecha": "2027-01-02",
         "hora": "18:00",
-        "nombre": "Cierre de año en el Museo de la Memoria",
-        "lugar": "Museo de la Memoria",
+        "nombre": "Masha y los osos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-16",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-07",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-16",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-07",
+        "hora": "20:00",
+        "nombre": "Hermanas diabólicas en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-16",
-        "hora": "19:00",
-        "nombre": "Museo Castagnino| Grabación en vivo de Arte Compacto en el marco del 89º Aniversario",
-        "lugar": "Museo Municipal de Bellas Artes Juan B. Castagnino",
+        "fecha": "2027-01-08",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-16",
-        "hora": "19:30",
-        "nombre": "57 Aniversario Observatorio Astronómico La Vigil",
-        "lugar": "Terraza del Observatorio de la Vigil - Alem 3084 7mo piso",
+        "fecha": "2027-01-08",
+        "hora": "20:00",
+        "nombre": "Los bobos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-17",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-09",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-17",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-09",
+        "hora": "18:00",
+        "nombre": "Entre plumas y picos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-18",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-14",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-18",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-15",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-19",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-15",
+        "hora": "20:00",
+        "nombre": "Alpha en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-19",
-        "hora": "19:00",
-        "nombre": "Muestra y Cierre de Talleres",
-        "lugar": "Centro Cultural Parque Alem",
+        "fecha": "2027-01-16",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-20",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-16",
+        "hora": "18:00",
+        "nombre": "Masha y los osos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-20",
-        "hora": "19:00",
-        "nombre": "El Mercado de las Artes despide el año con más de 100 artistas rosarinos",
-        "lugar": "Ex Aduana - Av. Belgrano 328",
+        "fecha": "2027-01-21",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-21",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-21",
+        "hora": "20:00",
+        "nombre": "Hermanas diabólicas en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-22",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-22",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-22",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-22",
+        "hora": "20:00",
+        "nombre": "Los bobos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-23",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-23",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-23",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-23",
+        "hora": "18:00",
+        "nombre": "Entre plumas y picos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-24",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-28",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-24",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-29",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-25",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-01-29",
+        "hora": "20:00",
+        "nombre": "Alpha en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-25",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-30",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-26",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-01-30",
+        "hora": "18:00",
+        "nombre": "Masha y los osos en Cine Lumière",
+        "lugar": "Centro Cultural Cine Lumière",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-27",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-02-04",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-28",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-02-05",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-29",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-02-06",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-29",
-        "hora": "17:00",
-        "nombre": "La Ruta de los Azulejos, nuevo horario",
-        "lugar": "Museo de la Ciudad Wladimir Mikielievich",
+        "fecha": "2027-02-11",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       },
       {
-        "fecha": "2026-12-30",
-        "hora": "08:00",
-        "nombre": "Muestra fotográfica \"¿Será que tu me conoces?\"",
-        "lugar": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+        "fecha": "2027-02-12",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
+        "origen": "Municipalidad de Rosario"
+      },
+      {
+        "fecha": "2027-02-13",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
+        "origen": "Municipalidad de Rosario"
+      },
+      {
+        "fecha": "2027-02-18",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
+        "origen": "Municipalidad de Rosario"
+      },
+      {
+        "fecha": "2027-02-19",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
+        "origen": "Municipalidad de Rosario"
+      },
+      {
+        "fecha": "2027-02-20",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
+        "origen": "Municipalidad de Rosario"
+      },
+      {
+        "fecha": "2027-02-25",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
+        "origen": "Municipalidad de Rosario"
+      },
+      {
+        "fecha": "2027-02-26",
+        "hora": "16:00",
+        "nombre": "Imaginar la ciudad — Muestra lúdica de Francesco Tonucci",
+        "lugar": "Casa de Cultura Barrio Alvear",
         "origen": "Municipalidad de Rosario"
       }
     ],
@@ -1695,19 +1695,19 @@
       "consultas_fallidas": 0
     },
     "pendientes": {
-      "cantidad": 303,
-      "mayores_7_dias": 280,
-      "antiguedad_maxima_dias": 57,
+      "cantidad": 305,
+      "mayores_7_dias": 281,
+      "antiguedad_maxima_dias": 58,
       "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
       "por_fuente": {
         "EntradaFan": 3,
         "Instituto Politécnico — Novedades": 12,
         "Planaxia": 11,
         "Rosario Times": 33,
-        "SalePlan": 244
+        "SalePlan": 246
       }
     },
-    "minutos_hasta_informe": 22.73,
+    "minutos_hasta_informe": 23.85,
     "tiempo_intervencion_humana": "No medido"
   }
 }
