@@ -1,25 +1,5 @@
 {
-  "fuentes_sin_diagnostico": [
-    "Bajada de los Maestros",
-    "Beatmemo",
-    "Experimental - Museo de Ciencias en Movimiento",
-    "Muestra Inmersiva: Estación Rosario 300",
-    "Museo Diario La Capital",
-    "Museo Histórico Provincial Julio Marc",
-    "Museo Provincial de Ciencias Naturales Dr. Ángel Gallardo",
-    "Museo de Arte Contemporáneo de Rosario (MACRO)",
-    "Museo de Arte Decorativo Firma y Odilo Estévez",
-    "Museo de Arte Sacro Barnes",
-    "Museo de Bellas Artes Juan B. Castagnino",
-    "Museo de Sitio: \"El Paraná y las islas\"",
-    "Museo de la Bolsa de Comercio",
-    "Museo de la Ciudad",
-    "Museo de la Memoria",
-    "Museo de la Salud",
-    "Museo de la ópera",
-    "Museo del Deporte Santafesino",
-    "Sala de las Banderas"
-  ],
+  "fuentes_sin_diagnostico": [],
   "municipal": {
     "diagnostico_actual": true,
     "fichas_consultadas": 40,
@@ -30,8 +10,8 @@
   },
   "pendientes": {
     "cantidad": 306,
-    "mayores_7_dias": 281,
-    "antiguedad_maxima_dias": 58,
+    "mayores_7_dias": 284,
+    "antiguedad_maxima_dias": 59,
     "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
     "por_fuente": {
       "EntradaFan": 3,
@@ -41,6 +21,6 @@
       "SalePlan": 246
     }
   },
-  "minutos_hasta_informe": 23.52,
+  "minutos_hasta_informe": 29.38,
   "tiempo_intervencion_humana": "No medido"
 }
