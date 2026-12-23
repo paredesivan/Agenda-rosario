@@ -1,46 +1,26 @@
 {
-  "fuentes_sin_diagnostico": [
-    "Bajada de los Maestros",
-    "Beatmemo",
-    "Experimental - Museo de Ciencias en Movimiento",
-    "Muestra Inmersiva: Estación Rosario 300",
-    "Museo Diario La Capital",
-    "Museo Histórico Provincial Julio Marc",
-    "Museo Provincial de Ciencias Naturales Dr. Ángel Gallardo",
-    "Museo de Arte Contemporáneo de Rosario (MACRO)",
-    "Museo de Arte Decorativo Firma y Odilo Estévez",
-    "Museo de Arte Sacro Barnes",
-    "Museo de Bellas Artes Juan B. Castagnino",
-    "Museo de Sitio: \"El Paraná y las islas\"",
-    "Museo de la Bolsa de Comercio",
-    "Museo de la Ciudad",
-    "Museo de la Memoria",
-    "Museo de la Salud",
-    "Museo de la ópera",
-    "Museo del Deporte Santafesino",
-    "Sala de las Banderas"
-  ],
+  "fuentes_sin_diagnostico": [],
   "municipal": {
     "diagnostico_actual": true,
-    "fichas_consultadas": 0,
+    "fichas_consultadas": 40,
     "aplazadas_por_bloqueo": 1,
-    "fichas_leidas": 0,
-    "no_consultadas_por_pausa": 40,
+    "fichas_leidas": 40,
+    "no_consultadas_por_pausa": 0,
     "consultas_fallidas": 0
   },
   "pendientes": {
-    "cantidad": 332,
-    "mayores_7_dias": 304,
-    "antiguedad_maxima_dias": 64,
+    "cantidad": 329,
+    "mayores_7_dias": 307,
+    "antiguedad_maxima_dias": 65,
     "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
     "por_fuente": {
-      "EntradaFan": 4,
+      "EntradaFan": 3,
       "Instituto Politécnico — Novedades": 13,
       "Planaxia": 11,
       "Rosario Times": 38,
-      "SalePlan": 266
+      "SalePlan": 264
     }
   },
-  "minutos_hasta_informe": 19.13,
+  "minutos_hasta_informe": 28.68,
   "tiempo_intervencion_humana": "No medido"
 }
