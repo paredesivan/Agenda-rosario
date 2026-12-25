@@ -1,27 +1,23 @@
 {
   "version": 1,
-  "generado": "2026-12-25T11:15:45-03:00",
-  "ejecucion_id": "51794409047-1",
-  "inicio": "2026-12-25T10:45:38-03:00",
+  "generado": "2026-12-25T17:15:47-03:00",
+  "ejecucion_id": "51838996741-1",
+  "inicio": "2026-12-25T16:50:14-03:00",
   "modo": "actualizar",
   "estado": "atencion",
-  "datos_actualizados": "2026-12-25 10:45",
-  "ultima_consulta_fuentes": "2026-12-25T11:15:21.780630-03:00",
+  "datos_actualizados": "2026-12-25 16:50",
+  "ultima_consulta_fuentes": "2026-12-25T17:15:27.799718-03:00",
   "fuentes_son_del_intento_actual": true,
   "resumen": {
     "eventos": 1012,
     "funciones_unicas": 1012,
     "nuevos": 0,
     "ausentes": 0,
-    "duplicados": 33,
+    "duplicados": 1,
     "conservados": 34,
     "fuentes": 99
   },
   "alertas": [
-    {
-      "tipo": "cobertura",
-      "mensaje": "1 fichas municipales no se pudieron consultar. Revisar COBERTURA_ACTUAL.md."
-    },
     {
       "tipo": "tareas",
       "mensaje": "No se pudieron desactivar todas las tareas antiguas. Consultar el resumen de Actions."
@@ -46,7 +42,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -59,7 +55,7 @@
       "conservados": 1,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -72,7 +68,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -85,7 +81,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -98,7 +94,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -111,7 +107,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -124,7 +120,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -137,7 +133,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -150,7 +146,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -163,7 +159,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -176,7 +172,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -189,7 +185,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -202,7 +198,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -215,7 +211,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -228,7 +224,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -241,20 +237,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Club Fosse",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -267,7 +263,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -280,7 +276,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -293,7 +289,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -306,7 +302,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -319,7 +315,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -332,7 +328,7 @@
       "motivo": "Sin diagnóstico en esta ejecución.",
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -345,7 +341,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -358,7 +354,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -372,7 +368,7 @@
       "caida": false,
       "diagnostico_desde": "El Cairo — CSV",
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -385,7 +381,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -398,7 +394,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -411,7 +407,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -424,7 +420,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -437,7 +433,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -450,7 +446,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -463,7 +459,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -476,7 +472,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -489,7 +485,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -502,7 +498,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -515,7 +511,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -528,7 +524,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -541,7 +537,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -554,7 +550,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -567,7 +563,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -580,7 +576,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -593,7 +589,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -606,7 +602,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -619,7 +615,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -632,7 +628,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -645,7 +641,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -658,7 +654,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -671,7 +667,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -684,7 +680,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -697,7 +693,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -710,7 +706,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -723,7 +719,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -736,7 +732,7 @@
       "conservados": 33,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -749,7 +745,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -762,7 +758,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -775,7 +771,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -788,7 +784,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -801,7 +797,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -814,7 +810,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -827,7 +823,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -840,7 +836,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -853,7 +849,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -866,7 +862,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -879,7 +875,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -892,7 +888,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -905,7 +901,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -918,7 +914,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -931,7 +927,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -944,7 +940,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -957,7 +953,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -970,7 +966,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -983,7 +979,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -996,7 +992,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1009,7 +1005,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1022,7 +1018,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1035,7 +1031,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1048,7 +1044,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1056,12 +1052,12 @@
       "estado": "pendiente",
       "motivo": "Hay fichas pendientes de revisión.",
       "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
-      "eventos": 6,
+      "eventos": 7,
       "antes": 6,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1074,7 +1070,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1087,7 +1083,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1100,20 +1096,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Rosario en Cartel",
-      "estado": "bien",
-      "motivo": "Consulta completada.",
-      "accion": "Sin intervención necesaria.",
+      "estado": "atencion",
+      "motivo": "No se pudo completar la lectura.",
+      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
       "eventos": 2,
       "antes": 2,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1126,7 +1122,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1139,7 +1135,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1152,7 +1148,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1160,12 +1156,12 @@
       "estado": "pendiente",
       "motivo": "Hay fichas pendientes de revisión.",
       "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
-      "eventos": 1,
+      "eventos": 0,
       "antes": 1,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1178,7 +1174,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1191,7 +1187,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1204,7 +1200,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1217,7 +1213,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1230,7 +1226,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1243,7 +1239,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1256,7 +1252,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1269,7 +1265,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1282,7 +1278,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1295,7 +1291,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1308,7 +1304,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1321,7 +1317,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-25T11:15:45-03:00",
+      "ultimo_diagnostico": "2026-12-25T17:15:47-03:00",
       "dias_sin_diagnostico": 0
     }
   ],
@@ -1365,7 +1361,7 @@
   ],
   "auditoria": {},
   "tareas_retiradas": {
-    "fecha": "2026-12-25T11:15:43-03:00",
+    "fecha": "2026-12-25T17:15:46-03:00",
     "desactivadas": [],
     "archivados": [],
     "pendientes": [
@@ -1378,7 +1374,7 @@
       "pruebas.yml"
     ]
   },
-  "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/51794409047",
+  "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/51838996741",
   "cambios": {
     "nuevos": [],
     "ausentes": []
@@ -1389,9 +1385,9 @@
       "diagnostico_actual": true,
       "fichas_consultadas": 40,
       "aplazadas_por_bloqueo": 1,
-      "fichas_leidas": 39,
+      "fichas_leidas": 40,
       "no_consultadas_por_pausa": 0,
-      "consultas_fallidas": 1
+      "consultas_fallidas": 0
     },
     "pendientes": {
       "cantidad": 336,
@@ -1406,7 +1402,7 @@
         "SalePlan": 265
       }
     },
-    "minutos_hasta_informe": 30.12,
+    "minutos_hasta_informe": 25.55,
     "tiempo_intervencion_humana": "No medido"
   }
 }
