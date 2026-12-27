@@ -4,23 +4,23 @@
     "diagnostico_actual": true,
     "fichas_consultadas": 40,
     "aplazadas_por_bloqueo": 1,
-    "fichas_leidas": 40,
+    "fichas_leidas": 39,
     "no_consultadas_por_pausa": 0,
-    "consultas_fallidas": 0
+    "consultas_fallidas": 1
   },
   "pendientes": {
-    "cantidad": 354,
-    "mayores_7_dias": 340,
+    "cantidad": 333,
+    "mayores_7_dias": 319,
     "antiguedad_maxima_dias": 69,
     "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
     "por_fuente": {
-      "EntradaFan": 18,
+      "EntradaFan": 4,
       "Instituto Politécnico — Novedades": 13,
       "Planaxia": 12,
       "Rosario Times": 41,
-      "SalePlan": 270
+      "SalePlan": 263
     }
   },
-  "minutos_hasta_informe": 22.53,
+  "minutos_hasta_informe": 23.02,
   "tiempo_intervencion_humana": "No medido"
 }
