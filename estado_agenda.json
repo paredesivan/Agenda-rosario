@@ -1,23 +1,27 @@
 {
   "version": 1,
-  "generado": "2026-12-28T04:02:55-03:00",
-  "ejecucion_id": "52239740771-1",
-  "inicio": "2026-12-28T03:29:57-03:00",
+  "generado": "2026-12-28T16:27:00-03:00",
+  "ejecucion_id": "52363699216-1",
+  "inicio": "2026-12-28T16:00:23-03:00",
   "modo": "actualizar",
   "estado": "atencion",
-  "datos_actualizados": "2026-12-28 03:30",
-  "ultima_consulta_fuentes": "2026-12-28T04:02:36.133595-03:00",
+  "datos_actualizados": "2026-12-28 16:00",
+  "ultima_consulta_fuentes": "2026-12-28T16:26:39.481069-03:00",
   "fuentes_son_del_intento_actual": true,
   "resumen": {
-    "eventos": 936,
-    "funciones_unicas": 936,
-    "nuevos": 0,
+    "eventos": 949,
+    "funciones_unicas": 949,
+    "nuevos": 13,
     "ausentes": 0,
-    "duplicados": 0,
-    "conservados": 55,
+    "duplicados": 30,
+    "conservados": 85,
     "fuentes": 99
   },
   "alertas": [
+    {
+      "tipo": "cobertura",
+      "mensaje": "1 fichas municipales no se pudieron consultar. Revisar COBERTURA_ACTUAL.md."
+    },
     {
       "tipo": "tareas",
       "mensaje": "No se pudieron desactivar todas las tareas antiguas. Consultar el resumen de Actions."
@@ -25,10 +29,6 @@
     {
       "tipo": "cobertura",
       "mensaje": "1 fichas municipales aplazadas por bloqueo previo; revisión automática semanal."
-    },
-    {
-      "tipo": "cobertura",
-      "mensaje": "19 fuentes registradas carecen de diagnóstico propio en este intento. Se mantienen visibles para revisar su cobertura."
     },
     {
       "tipo": "pendientes",
@@ -46,7 +46,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -56,10 +56,10 @@
       "accion": "Sin intervención necesaria.",
       "eventos": 98,
       "antes": 98,
-      "conservados": 25,
+      "conservados": 55,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -72,7 +72,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -85,7 +85,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -98,34 +98,34 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Bajada de los Maestros",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Beatmemo",
       "estado": "pendiente",
+      "motivo": "Hay fichas pendientes de revisión.",
+      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Biblioteca Argentina Dr. Juan Álvarez",
@@ -137,7 +137,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -150,7 +150,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -163,7 +163,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -176,20 +176,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Centro Cultural Parque de España",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "pendiente",
+      "motivo": "Hay fichas pendientes de revisión.",
+      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -202,7 +202,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -215,7 +215,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -228,7 +228,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -241,20 +241,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Club Fosse",
-      "estado": "bien",
-      "motivo": "Consulta completada.",
-      "accion": "Sin intervención necesaria.",
+      "estado": "atencion",
+      "motivo": "No se pudo completar la lectura.",
+      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -267,7 +267,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -280,7 +280,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -293,7 +293,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -306,20 +306,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Distrito Siete",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
-      "eventos": 0,
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
+      "eventos": 1,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -332,7 +332,7 @@
       "motivo": "Sin diagnóstico en esta ejecución.",
       "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -345,7 +345,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -358,20 +358,21 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "El Cairo Cine Público",
       "estado": "pendiente",
-      "eventos": 0,
+      "motivo": "Hay fichas pendientes de revisión.",
+      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
+      "eventos": 10,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
+      "diagnostico_desde": "El Cairo — CSV",
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -384,7 +385,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -397,7 +398,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -410,7 +411,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -418,12 +419,12 @@
       "estado": "bien",
       "motivo": "Consulta completada.",
       "accion": "Sin intervención necesaria.",
-      "eventos": 5,
+      "eventos": 6,
       "antes": 5,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -436,7 +437,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -449,20 +450,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Espacio Bravo",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -475,46 +476,46 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Experimental - Museo de Ciencias en Movimiento",
       "estado": "pendiente",
-      "eventos": 0,
-      "antes": 0,
-      "conservados": 0,
-      "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
-    },
-    {
-      "nombre": "Feria Internacional del Libro de Rosario",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "motivo": "Hay fichas pendientes de revisión.",
+      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
+    },
+    {
+      "nombre": "Feria Internacional del Libro de Rosario",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
+      "eventos": 0,
+      "antes": 0,
+      "conservados": 0,
+      "caida": false,
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Fundación FAER",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "pendiente",
+      "motivo": "La fuente no tiene un resultado concluyente.",
+      "accion": "Revisar el detalle en Actions si este estado se mantiene.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -527,7 +528,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -540,7 +541,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -553,7 +554,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -566,7 +567,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -579,7 +580,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -592,7 +593,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -605,33 +606,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Grieta",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Morada",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -644,33 +645,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Sonrisa de Beckett",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "La Tornería",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -683,7 +684,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -696,7 +697,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -709,33 +710,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Muestra Inmersiva: Estación Rosario 300",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Municipalidad de Rosario",
       "estado": "atencion",
       "motivo": "La fuente limitó el acceso.",
       "accion": "Se respetan sus pausas. Revisar si se repite.",
-      "eventos": 805,
+      "eventos": 806,
       "antes": 805,
       "conservados": 30,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -748,47 +749,47 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo Diario La Capital",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo Histórico Provincial Julio Marc",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo Provincial de Ciencias Naturales Dr. Ángel Gallardo",
       "estado": "pendiente",
+      "motivo": "Hay fichas pendientes de revisión.",
+      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo Urbano Arte a la Vista",
@@ -800,151 +801,151 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de Arte Contemporáneo de Rosario (MACRO)",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de Arte Decorativo Firma y Odilo Estévez",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de Arte Sacro Barnes",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de Bellas Artes Juan B. Castagnino",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de Sitio: \"El Paraná y las islas\"",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de la Bolsa de Comercio",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de la Ciudad",
       "estado": "pendiente",
+      "motivo": "Hay fichas pendientes de revisión.",
+      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de la Memoria",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de la Salud",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo de la ópera",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Museo del Deporte Santafesino",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Passline",
@@ -956,7 +957,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -969,7 +970,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -982,7 +983,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -995,7 +996,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1008,7 +1009,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1021,7 +1022,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1034,7 +1035,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1047,7 +1048,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1060,7 +1061,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1073,7 +1074,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1086,7 +1087,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1099,20 +1100,20 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Rosario en Cartel",
-      "estado": "pendiente",
-      "motivo": "Hay fichas pendientes de revisión.",
-      "accion": "Se reintentan en las próximas actualizaciones cuando corresponda.",
+      "estado": "atencion",
+      "motivo": "No se pudo completar la lectura.",
+      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
       "eventos": 1,
       "antes": 1,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1125,21 +1126,21 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Sala de las Banderas",
-      "estado": "pendiente",
+      "estado": "sin_novedades",
+      "motivo": "No se encontraron actividades nuevas verificables.",
+      "accion": "No hace falta intervenir por este resultado aislado.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
-      "motivo": "Sin diagnóstico en esta ejecución.",
-      "accion": "Revisar la fuente; su ausencia no demuestra que esté vacía.",
-      "diagnostico_actual": false,
-      "ultimo_diagnostico": "2026-12-27T21:15:47-03:00",
-      "dias_sin_diagnostico": 1
+      "diagnostico_actual": true,
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
+      "dias_sin_diagnostico": 0
     },
     {
       "nombre": "SalePlan",
@@ -1151,7 +1152,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1164,33 +1165,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Tandava",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Teatro Astengo",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 3,
       "antes": 3,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1203,7 +1204,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1216,33 +1217,33 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Teatro Municipal La Comedia",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 14,
       "antes": 14,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
       "nombre": "Teatro de la Manzana",
-      "estado": "atencion",
-      "motivo": "No se pudo completar la lectura.",
-      "accion": "Conservamos datos previos. Si persiste, revisar el extractor.",
+      "estado": "bien",
+      "motivo": "Consulta completada.",
+      "accion": "Sin intervención necesaria.",
       "eventos": 0,
       "antes": 0,
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1255,7 +1256,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1268,7 +1269,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1281,7 +1282,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1294,7 +1295,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1307,7 +1308,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     },
     {
@@ -1320,7 +1321,7 @@
       "conservados": 0,
       "caida": false,
       "diagnostico_actual": true,
-      "ultimo_diagnostico": "2026-12-28T04:02:55-03:00",
+      "ultimo_diagnostico": "2026-12-28T16:27:00-03:00",
       "dias_sin_diagnostico": 0
     }
   ],
@@ -1364,7 +1365,7 @@
   ],
   "auditoria": {},
   "tareas_retiradas": {
-    "fecha": "2026-12-28T04:02:53-03:00",
+    "fecha": "2026-12-28T16:26:58-03:00",
     "desactivadas": [],
     "archivados": [],
     "pendientes": [
@@ -1377,43 +1378,115 @@
       "pruebas.yml"
     ]
   },
-  "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/52239740771",
+  "ejecucion_url": "https://github.com/paredesivan/Agenda-rosario/actions/runs/52363699216",
   "cambios": {
-    "nuevos": [],
+    "nuevos": [
+      {
+        "fecha": "2027-01-09",
+        "hora": "21:00",
+        "nombre": "GRUPO CALI EN D7!",
+        "lugar": "Distrito Siete",
+        "origen": "Distrito Siete"
+      },
+      {
+        "fecha": "2027-01-21",
+        "hora": "18:00",
+        "nombre": "PRINCE",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-21",
+        "hora": "20:30",
+        "nombre": "BICHOS DE MAR",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-22",
+        "hora": "18:00",
+        "nombre": "LA PEQUEÑA HERMANA",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-22",
+        "hora": "20:30",
+        "nombre": "PRINCE",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-22",
+        "hora": "22:30",
+        "nombre": "BICHOS DE MAR",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-23",
+        "hora": "18:00",
+        "nombre": "PRINCE",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-23",
+        "hora": "20:30",
+        "nombre": "BICHOS DE MAR",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-23",
+        "hora": "22:30",
+        "nombre": "LA PEQUEÑA HERMANA",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-24",
+        "hora": "20:30",
+        "nombre": "BICHOS DE MAR",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-01-24",
+        "hora": "22:30",
+        "nombre": "PRINCE",
+        "lugar": "El Cairo Cine Público",
+        "origen": "El Cairo Cine Público"
+      },
+      {
+        "fecha": "2027-02-19",
+        "hora": "21:00",
+        "nombre": "NOCHES DEL LUNARIO - CAMPEDRINOS | MAGGIE CULLEN | TABALEROS",
+        "lugar": "La Segunda Seguros Arena",
+        "origen": "Entrada Play"
+      },
+      {
+        "fecha": "2027-01-07",
+        "hora": "19:00",
+        "nombre": "Indietrónica y art pop en el macro",
+        "lugar": "Museo de Arte Contemporáneo Rosario (MACRO)",
+        "origen": "Municipalidad de Rosario"
+      }
+    ],
     "ausentes": []
   },
   "control_cobertura": {
-    "fuentes_sin_diagnostico": [
-      "Bajada de los Maestros",
-      "Beatmemo",
-      "Experimental - Museo de Ciencias en Movimiento",
-      "Muestra Inmersiva: Estación Rosario 300",
-      "Museo Diario La Capital",
-      "Museo Histórico Provincial Julio Marc",
-      "Museo Provincial de Ciencias Naturales Dr. Ángel Gallardo",
-      "Museo de Arte Contemporáneo de Rosario (MACRO)",
-      "Museo de Arte Decorativo Firma y Odilo Estévez",
-      "Museo de Arte Sacro Barnes",
-      "Museo de Bellas Artes Juan B. Castagnino",
-      "Museo de Sitio: \"El Paraná y las islas\"",
-      "Museo de la Bolsa de Comercio",
-      "Museo de la Ciudad",
-      "Museo de la Memoria",
-      "Museo de la Salud",
-      "Museo de la ópera",
-      "Museo del Deporte Santafesino",
-      "Sala de las Banderas"
-    ],
+    "fuentes_sin_diagnostico": [],
     "municipal": {
       "diagnostico_actual": true,
       "fichas_consultadas": 40,
       "aplazadas_por_bloqueo": 1,
-      "fichas_leidas": 40,
+      "fichas_leidas": 39,
       "no_consultadas_por_pausa": 0,
-      "consultas_fallidas": 0
+      "consultas_fallidas": 1
     },
     "pendientes": {
-      "cantidad": 332,
+      "cantidad": 334,
       "mayores_7_dias": 324,
       "antiguedad_maxima_dias": 70,
       "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
@@ -1422,10 +1495,10 @@
         "Instituto Politécnico — Novedades": 13,
         "Planaxia": 12,
         "Rosario Times": 41,
-        "SalePlan": 262
+        "SalePlan": 264
       }
     },
-    "minutos_hasta_informe": 32.97,
+    "minutos_hasta_informe": 26.62,
     "tiempo_intervencion_humana": "No medido"
   }
 }
