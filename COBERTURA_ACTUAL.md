@@ -4,7 +4,7 @@ Compara diagnósticos de extracción y agenda. No mide publicaciones nunca descu
 
 Datos de la agenda: 2026-12-28 16:00. Corte: 2026-12-28.
 Eventos futuros: 949. Revisión municipal: 2026-12-28T16:00:26.959115-03:00.
-Diagnóstico municipal de este intento: sí.
+Diagnóstico municipal de este intento: no; es un corte anterior o una revisión local.
 
 | Resultado municipal | Fichas |
 |---|---:|
