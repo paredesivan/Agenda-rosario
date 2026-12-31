@@ -2,16 +2,16 @@
   "fuentes_sin_diagnostico": [],
   "municipal": {
     "diagnostico_actual": true,
-    "fichas_consultadas": 17,
-    "aplazadas_por_bloqueo": 0,
-    "fichas_leidas": 15,
-    "no_consultadas_por_pausa": 23,
-    "consultas_fallidas": 2
+    "fichas_consultadas": 0,
+    "aplazadas_por_bloqueo": 1,
+    "fichas_leidas": 0,
+    "no_consultadas_por_pausa": 40,
+    "consultas_fallidas": 0
   },
   "pendientes": {
     "cantidad": 338,
-    "mayores_7_dias": 326,
-    "antiguedad_maxima_dias": 72,
+    "mayores_7_dias": 330,
+    "antiguedad_maxima_dias": 73,
     "criterio": "Desde la primera evidencia registrada; puede ser anterior.",
     "por_fuente": {
       "EntradaFan": 4,
@@ -21,6 +21,6 @@
       "SalePlan": 267
     }
   },
-  "minutos_hasta_informe": 25.25,
+  "minutos_hasta_informe": 32.38,
   "tiempo_intervencion_humana": "No medido"
 }
