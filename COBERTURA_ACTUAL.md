@@ -2,35 +2,28 @@
 
 Compara diagnósticos de extracción y agenda. No mide publicaciones nunca descubiertas ni garantiza cobertura completa de las fuentes.
 
-Datos de la agenda: 2026-12-30 16:30. Corte: 2026-12-30.
-Eventos futuros: 949. Revisión municipal: 2026-12-30T16:30:55.592241-03:00.
+Datos de la agenda: 2026-12-30 22:03. Corte: 2026-12-30.
+Eventos futuros: 949. Revisión municipal: 2026-12-30T22:03:00.740987-03:00.
 Diagnóstico municipal de este intento: sí.
 
 | Resultado municipal | Fichas |
 |---|---:|
-| con_funciones_extraidas | 24 |
-| sin_funciones_extraidas | 16 |
+| sin_funciones_extraidas | 6 |
+| con_funciones_extraidas | 9 |
+| consulta_fallida | 2 |
 
 Funciones extraídas ausentes de la agenda: 0.
 
 ## Consultas fallidas y fichas sin funciones
 
-- https://www.rosario.gob.ar/inicio/125-anos-del-parque-de-la-independencia — Bloque sin sede verificable
-- https://www.rosario.gob.ar/inicio/ajedrez-en-el-oeste — Sin título o fuera del alcance cultural/recreativo (se excluye formación)
-- https://www.rosario.gob.ar/inicio/red-de-mujeres-del-sur-0 — Sin título o fuera del alcance cultural/recreativo (se excluye formación)
-- https://www.rosario.gob.ar/inicio/clases-de-tango-danza — Sin título o fuera del alcance cultural/recreativo (se excluye formación)
-- https://www.rosario.gob.ar/inicio/el-rio-la-luna-y-el-riel-en-la-isla-de-los-inventos — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/enero-en-cine-lumiere-2 — Bloque sin sede verificable
-- https://www.rosario.gob.ar/inicio/festival-faro-2027 — Bloque sin sede verificable
-- https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos — Sin fechas/horarios interpretables dentro del horizonte; Bloque sin sede verificable
-- https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/125-anos-del-parque-independencia-en-el-jardin-de-los-ninos — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/actividad-fisica-y-danza-para-adultos-mayores — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/bajo-tus-pies-en-cine-lumiere — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/bienestar-y-actividad-fisica-en-el-sudoeste — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/checker-tobi-y-el-viaje-los-rios-voladores-en-cine-lumiere — Sin fechas/horarios interpretables dentro del horizonte
-- https://www.rosario.gob.ar/inicio/cine-sobre-las-vias-en-enero — Sin fechas/horarios interpretables dentro del horizonte
+- https://www.rosario.gob.ar/inicio/animadores-juveniles-en-el-distrito-sudoeste — Sin título o fuera del alcance cultural/recreativo (se excluye formación)
+- https://www.rosario.gob.ar/inicio/hockey-para-ninos-y-preadolescentes-en-el-distrito-sudoeste — Sin título o fuera del alcance cultural/recreativo (se excluye formación)
+- https://www.rosario.gob.ar/inicio/cine-sobre-las-vias-en-febrero — Sin fechas/horarios interpretables dentro del horizonte
+- https://www.rosario.gob.ar/inicio/circuitos-culturales-65-anos-edicion-verano-2027 — Bloque sin sede verificable
+- https://www.rosario.gob.ar/inicio/la-novia-del-diablo-en-cine-lumiere — Sin fechas/horarios interpretables dentro del horizonte
+- https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad — 404 Client Error: Not Found for url: https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad
+- https://www.rosario.gob.ar/inicio/muestra-de-arte-urbano-confluencia-en-el-galpon-11 — Sin fechas/horarios interpretables dentro del horizonte
+- https://www.rosario.gob.ar/inicio/planetario-modo-verano — 403 Client Error: Forbidden for url: https://www.rosario.gob.ar/inicio/planetario-modo-verano
 
 ## Candidatos y resolución
 
@@ -459,13 +452,13 @@ Los candidatos no equivalen a eventos únicos perdidos. La resolución conserva 
 - https://www.ips.edu.ar/mesas-de-examenes-diciembre-2026.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
 - https://www.ips.edu.ar/enunciado-matematica-ingreso-2027.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
 - https://www.ips.edu.ar/resultados-pruebas-de-seleccion-ingreso-2027.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
-- https://www.ips.edu.ar/visita-y-registrate-en-el-portal.html — pendiente: Aviso administrativo u oferta de formación excluidos; Acceso para público general no confirmado
 - https://www.ips.edu.ar/fechas-de-sorteo-de-temas-y-entrevistas-del-concurso-de-titularizacion-para-un-cargo-de-asesor-a-pedagogico-a.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
 - https://www.ips.edu.ar/acta-sorteo-de-temas-y-orden-de-exposicion-para-el-concurso-de-titularzacion-para-un-1-cargo-de-asesor-pedagogico.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
+- https://www.ips.edu.ar/ingreso-secundario-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
+- https://www.ips.edu.ar/visita-y-registrate-en-el-portal.html — pendiente: Aviso administrativo u oferta de formación excluidos; Acceso para público general no confirmado
 - https://www.ips.edu.ar/impresion-3d-en-nexo-tecnologico.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/importante-examen-de-ingreso-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/atencion-estudiantes-de-2-ano.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/acta-asamblea-dpto-de-cs-humanas-y-naturales-para-eleccion-de-la-terna-para-un-cargo-de-jefe-de-dpto.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/calendario-academico-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
-- https://www.ips.edu.ar/eleccion-de-especialidades-2do.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
-- https://www.ips.edu.ar/ingreso-secundario-2027.html — diferido: Turno de revisión rotativa en otra ejecución
+- https://www.ips.edu.ar/eleccion-de-especialidades-2do.html — diferido: Turno de revisión rotativa en otra ejecución
