@@ -2,22 +2,23 @@
 
 Compara diagnósticos de extracción y agenda. No mide publicaciones nunca descubiertas ni garantiza cobertura completa de las fuentes.
 
-Datos de la agenda: 2027-01-01 13:41. Corte: 2027-01-01.
-Eventos futuros: 1019. Revisión municipal: 2027-01-01T13:41:54.941086-03:00.
+Datos de la agenda: 2027-01-01 20:36. Corte: 2027-01-01.
+Eventos futuros: 1019. Revisión municipal: 2027-01-01T20:36:35.482961-03:00.
 Diagnóstico municipal de este intento: sí.
 
 | Resultado municipal | Fichas |
 |---|---:|
-| con_funciones_extraidas | 33 |
-| sin_funciones_extraidas | 6 |
-| consulta_fallida | 1 |
+| sin_funciones_extraidas | 9 |
+| con_funciones_extraidas | 31 |
 
 Funciones extraídas ausentes de la agenda: 0.
 
 ## Consultas fallidas y fichas sin funciones
 
-- https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos — Bloque sin sede verificable
-- https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad — 404 Client Error: Not Found for url: https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad
+- https://www.rosario.gob.ar/inicio/enero-en-cine-lumiere-2 — Bloque sin sede verificable
+- https://www.rosario.gob.ar/inicio/experimental.-museo-de-ciencias-en-movimiento — Bloque sin sede verificable
+- https://www.rosario.gob.ar/inicio/festival-faro-2027 — Bloque sin sede verificable
+- https://www.rosario.gob.ar/inicio/la-novia-del-diablo-en-cine-lumiere — Sin fechas/horarios interpretables dentro del horizonte
 - https://www.rosario.gob.ar/inicio/125-anos-del-parque-de-la-independencia — Bloque sin sede verificable
 - https://www.rosario.gob.ar/inicio/bajo-tus-pies-en-cine-lumiere — Sin fechas/horarios interpretables dentro del horizonte
 - https://www.rosario.gob.ar/inicio/checker-tobi-y-el-viaje-los-rios-voladores-en-cine-lumiere — Sin fechas/horarios interpretables dentro del horizonte
@@ -92,6 +93,7 @@ Los candidatos no equivalen a eventos únicos perdidos. La resolución conserva 
 - https://www.entradafan.com.ar/entradas-tan-bionica-rosario/e/16642 — descartado: Las fechas conocidas están vencidas; evidencia conservada y revisión semanal
 - https://www.entradafan.com.ar/entradas-seru-giran-rosario/e/17764 — descartado: Todas las funciones detectadas están vencidas
 - https://www.entradafan.com.ar/entradas-maria-becerra-rosario/e/17726 — descartado: Todas las funciones detectadas están vencidas
+- https://www.entradafan.com.ar/entradas-ha-ash-rosario/e/17863 — corroborado: Todas las funciones futuras ya tienen respaldo prioritario
 - https://www.entradafan.com.ar/entradas-axel-rosario/e/18101 — descartado: Todas las funciones detectadas están vencidas
 - https://www.entradafan.com.ar/entradas-dyango-rosario/e/18102 — descartado: Todas las funciones detectadas están vencidas
 - https://www.entradafan.com.ar/entradas-hairspray-rosario/e/18097 — descartado: Todas las funciones detectadas están vencidas
@@ -124,7 +126,6 @@ Los candidatos no equivalen a eventos únicos perdidos. La resolución conserva 
 - https://www.entradafan.com.ar/entradas-las-chicas-de-la-culpa-rosario/e/18581 — corroborado: Todas las funciones futuras ya tienen respaldo prioritario
 - https://www.entradafan.com.ar/entradas-chungo-rosario/e/18313 — pendiente: Sin coincidencia oficial ni ficha primaria interpretable; reintento automático
 - https://www.entradafan.com.ar/entradas-la-konga-rosario/e/18425 — pendiente: Sin coincidencia oficial ni ficha primaria interpretable; reintento automático
-- https://www.entradafan.com.ar/entradas-ha-ash-rosario/e/17863 — pendiente: Sin coincidencia oficial ni ficha primaria interpretable; reintento automático
 - https://www.entradafan.com.ar/entradas-las-gratitudes-rosario/e/18080 — pendiente: Sin coincidencia oficial ni ficha primaria interpretable; reintento automático
 - https://saleplan.ar/santa-fe/rosario/planes/GQTPDMR77BCK/candlelight-lo-mejor-de-hans-zimmer — corroborado: Todas las funciones futuras ya tienen respaldo prioritario
 - https://saleplan.ar/santa-fe/rosario/planes/RA7P8ATRBTH7/candlelight-tributo-a-joan-manuel-serrat — descartado: Las fechas conocidas están vencidas; evidencia conservada y revisión semanal
@@ -451,16 +452,16 @@ Los candidatos no equivalen a eventos únicos perdidos. La resolución conserva 
 - https://www.ips.edu.ar/acta-cierre-de-inscriptos-al-escalafonamiento-del-dpto-de-mecanica.html — descartado: Aviso administrativo institucional; no es una salida pública
 - https://www.ips.edu.ar/mesas-extraordinarias-consulta-el-cronograma-2.html — descartado: Aviso administrativo institucional; no es una salida pública
 - https://www.ips.edu.ar/importante-mesas-complementarias-turno-noviembre-diciembre-2026-regulares.html — descartado: Aviso administrativo institucional; no es una salida pública
-- https://www.ips.edu.ar/importante-examen-de-ingreso-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
-- https://www.ips.edu.ar/mesas-de-examenes-diciembre-2026.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
-- https://www.ips.edu.ar/enunciado-matematica-ingreso-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/resultados-pruebas-de-seleccion-ingreso-2027.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
-- https://www.ips.edu.ar/visita-y-registrate-en-el-portal.html — pendiente: Aviso administrativo u oferta de formación excluidos; Acceso para público general no confirmado
 - https://www.ips.edu.ar/fechas-de-sorteo-de-temas-y-entrevistas-del-concurso-de-titularizacion-para-un-cargo-de-asesor-a-pedagogico-a.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
 - https://www.ips.edu.ar/acta-sorteo-de-temas-y-orden-de-exposicion-para-el-concurso-de-titularzacion-para-un-1-cargo-de-asesor-pedagogico.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
 - https://www.ips.edu.ar/impresion-3d-en-nexo-tecnologico.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
+- https://www.ips.edu.ar/eleccion-de-especialidades-2do.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
+- https://www.ips.edu.ar/ingreso-secundario-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
+- https://www.ips.edu.ar/visita-y-registrate-en-el-portal.html — pendiente: Aviso administrativo u oferta de formación excluidos; Acceso para público general no confirmado
+- https://www.ips.edu.ar/importante-examen-de-ingreso-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
+- https://www.ips.edu.ar/mesas-de-examenes-diciembre-2026.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
+- https://www.ips.edu.ar/enunciado-matematica-ingreso-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/atencion-estudiantes-de-2-ano.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
 - https://www.ips.edu.ar/acta-asamblea-dpto-de-cs-humanas-y-naturales-para-eleccion-de-la-terna-para-un-cargo-de-jefe-de-dpto.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
-- https://www.ips.edu.ar/calendario-academico-2027.html — pendiente: La noticia no informa fecha completa de una actividad; Acceso para público general no confirmado
-- https://www.ips.edu.ar/eleccion-de-especialidades-2do.html — reintentar: Cuota diaria de ocho fichas agotada; reintento automático
-- https://www.ips.edu.ar/ingreso-secundario-2027.html — diferido: Turno de revisión rotativa en otra ejecución
+- https://www.ips.edu.ar/calendario-academico-2027.html — diferido: Turno de revisión rotativa en otra ejecución
